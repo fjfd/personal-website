@@ -12,7 +12,7 @@ export function Intro() {
             {site.intro.title}
           </p>
           <h2 className="font-heading text-4xl leading-tight text-foreground md:text-5xl">
-            Photographs that keep their distance — and invite you closer.
+            {site.intro.headline}
           </h2>
         </div>
         <div className="space-y-6 self-end text-base leading-relaxed text-muted-foreground md:text-[1.05rem]">
