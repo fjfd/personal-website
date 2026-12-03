@@ -10,6 +10,21 @@ const spanClass: Record<number, string> = {
   12: "md:col-span-12",
 }
 
+const startClass: Record<number, string> = {
+  1: "md:col-start-1",
+  2: "md:col-start-2",
+  3: "md:col-start-3",
+  4: "md:col-start-4",
+  5: "md:col-start-5",
+  6: "md:col-start-6",
+  7: "md:col-start-7",
+  8: "md:col-start-8",
+  9: "md:col-start-9",
+  10: "md:col-start-10",
+  11: "md:col-start-11",
+  12: "md:col-start-12",
+}
+
 export function WorkGallery() {
   return (
     <section id="work" className="bg-background">
@@ -33,7 +48,7 @@ export function WorkGallery() {
             <figure
               key={item.id}
               className={`group ${spanClass[item.span] ?? "md:col-span-6"} ${
-                item.span === 4 ? "md:col-start-5" : ""
+                item.start ? (startClass[item.start] ?? "") : ""
               }`}
             >
               <div

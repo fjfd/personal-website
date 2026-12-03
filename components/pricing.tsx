@@ -1,4 +1,4 @@
-import { pricing } from "@/lib/site"
+import { pricing, site } from "@/lib/site"
 
 export function Pricing() {
   return (
@@ -9,14 +9,13 @@ export function Pricing() {
       <div className="mx-auto max-w-6xl px-6 py-24 md:px-10 md:py-32">
         <div className="mb-14 max-w-2xl md:mb-20">
           <p className="mb-4 text-[0.7rem] tracking-[0.22em] text-muted-foreground uppercase">
-            Pricing
+            {site.pricing.title}
           </p>
           <h2 className="font-heading text-4xl text-foreground md:text-5xl">
-            Clear rates for sessions, assignments, and prints
+            {site.pricing.headline}
           </h2>
           <p className="mt-5 text-base leading-relaxed text-muted-foreground">
-            Placed after the gallery so the work sets the tone before the
-            numbers. Final quotes depend on travel, usage, and turnaround.
+            {site.pricing.note}
           </p>
         </div>
 

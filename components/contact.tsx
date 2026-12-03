@@ -8,15 +8,13 @@ export function Contact() {
       <div className="mx-auto flex max-w-6xl flex-col gap-10 px-6 py-24 md:flex-row md:items-end md:justify-between md:gap-16 md:px-10 md:py-32">
         <div className="max-w-xl">
           <p className="mb-4 text-[0.7rem] tracking-[0.22em] text-muted-foreground uppercase">
-            Contact
+            {site.contact.title}
           </p>
           <h2 className="font-heading text-4xl text-foreground md:text-5xl">
-            Write when you have a place, a person, or a brief in mind.
+            {site.contact.headline}
           </h2>
           <p className="mt-5 text-base leading-relaxed text-muted-foreground">
-            The email link sits in the header and here so it is never hard to
-            find. Share dates, location, and what you hope the photographs will
-            hold.
+            {site.contact.body}
           </p>
         </div>
 
@@ -30,9 +28,7 @@ export function Contact() {
           >
             {site.email}
           </a>
-          <p className="text-sm text-muted-foreground">
-            Prefer a short note with preferred dates and location.
-          </p>
+          <p className="text-sm text-muted-foreground">{site.contact.hint}</p>
         </div>
       </div>
     </section>

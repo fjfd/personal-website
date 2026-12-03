@@ -19,6 +19,18 @@ export const site = {
     note:
       "Placeholder photographs mark each frame. Swap them for your own files — paths are listed in PLACEHOLDERS.md.",
   },
+  pricing: {
+    title: "Pricing",
+    headline: "Clear rates for sessions, assignments, and prints",
+    note:
+      "Placed after the gallery so the work sets the tone before the numbers. Final quotes depend on travel, usage, and turnaround.",
+  },
+  contact: {
+    title: "Contact",
+    headline: "Write when you have a place, a person, or a brief in mind.",
+    body: "The email link sits in the header and here so it is never hard to find. Share dates, location, and what you hope the photographs will hold.",
+    hint: "Prefer a short note with preferred dates and location.",
+  },
 } as const
 
 export const navLinks = [
@@ -38,6 +50,8 @@ export type WorkItem = {
   height: number
   /** Desktop grid span out of 12 columns */
   span: number
+  /** Optional desktop grid column start (1–12) */
+  start?: number
   placeholderNote: string
 }
 
@@ -100,6 +114,7 @@ export const work: WorkItem[] = [
     width: 1200,
     height: 1200,
     span: 4,
+    start: 5,
     placeholderNote: "Detail / square — replace with a texture or intimate detail",
   },
 ]
