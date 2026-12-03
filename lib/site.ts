@@ -1,8 +1,8 @@
 export const site = {
-  name: "A. Morgan",
+  name: "Alex Rivera",
   role: "Photographer",
   tagline: "Quiet frames of light, place, and people.",
-  email: "hello@amorgan.studio",
+  email: "hello@example.com",
   location: "Based wherever the light is good",
   intro: {
     title: "Introduction",
